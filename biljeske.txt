@@ -4,3 +4,6 @@ Pocetak rada na projektu.
 
 
 Ovo je moja druga tekstualna datoteka u Git repozitoriju.
+
+
+Dodana nova biljeska tijekom druge faze rada.
